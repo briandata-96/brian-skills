@@ -1,0 +1,11 @@
+{
+  "name": "brian-skills",
+  "owner": { "name": "briandata-96" },
+  "plugins": [
+    {
+      "name": "cartoncheck",
+      "source": "./plugins/cartoncheck",
+      "description": "Check carton and product dimensions in Qarma inspection reports"
+    }
+  ]
+}
