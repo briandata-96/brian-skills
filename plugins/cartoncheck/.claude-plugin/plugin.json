@@ -1,0 +1,5 @@
+{
+  "name": "cartoncheck",
+  "description": "Check carton and product dimensions in Qarma inspection reports",
+  "version": "1.0.0"
+}
